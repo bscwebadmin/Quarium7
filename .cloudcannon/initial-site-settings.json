@@ -3,7 +3,7 @@
   "mode": "hosted",
   "build_configuration": {
     "hugoVersion": "0.157.0",
-    "rubyVersion": "3.3.10",
+    "rubyVersion": "3.2.0",
     "nodeVersion": "22",
     "denoVersion": "2.7.1",
     "environment_variables": [
