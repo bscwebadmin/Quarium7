@@ -1,29 +1,26 @@
-<style id="offline-fixes">
-        /* Lazy-loaded images */
-        img[data-src], img[data-image] { opacity: 1 !important; }
-        .lazyload, .lazyloading { opacity: 1 !important; }
-        .offline-fallback-img { display: block !important; }
-        
-        /* Animation classes that hide content until JS runs */
-        [data-animation-role].animation-loaded { opacity: 1 !important; }
-        .preFade.animation-loaded, .preSlide.animation-loaded { 
-          opacity: 1 !important; 
-          transform: none !important; 
-        }
-        
-        /* Squarespace images */
-        .sqs-image img, .content-fill img { opacity: 1 !important; }
-        .fluid-image-container img { opacity: 1 !important; }
-        
-        /* Embeds */
-        iframe { max-width: 100% !important; }
-        .sqs-block-video, .sqs-block-embed, .embed-block { overflow: visible !important; }
-        .video-player iframe, .sqs-video-wrapper iframe { display: block !important; opacity: 1 !important; }
-        
-        /* Smooth scrolling for anchor links */
-        html { scroll-behavior: smooth; }
-        
-        /* Wix hidden-during-prewarmup elements */
-        .hidden-during-prewarmup { opacity: 1 !important; visibility: visible !important; }
-      </style>
-<link rel="stylesheet" href="/assets/css/inline-styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description | strip | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ page.og_title | default: site.og_title | escape }}">
+<meta property="og:description" content="{{ page.og_description | default: site.og_description | escape }}">
+<meta property="og:image" content="{{ page.image | default: site.og_image | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050608">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/favicon-32x32.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+<link rel="preload" href="{{ '/assets/fonts/inline-754fdb31c9906e82.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('q7-theme'); } catch (e) {}
+  if (t !== 'dark' && t !== 'light') t = 'dark';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>

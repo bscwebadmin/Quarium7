@@ -1,10 +1,8 @@
 ---
 layout: null
-sitemap: true
+sitemap: false
 ---
 User-agent: *
-Sitemap: {{ site.url }}/sitemap.xml
-Disallow: /search/
-Disallow: /success/
-Disallow: /tags/
-Disallow: /categories/
+Allow: /
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

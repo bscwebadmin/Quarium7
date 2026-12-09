@@ -1,9 +1,456 @@
 ---
-title: >-
-description: >-
-keywords: >-
-image:
 layout: default
+title: "Quarium 7 | Next generation reactivity. Superior results."
 permalink: /
 ---
+<main id="main">
+<!-- ============================== HERO -->
+<section class="hero" id="top" aria-labelledby="h1">
+  <canvas id="field" aria-hidden="true" width="1920" height="1080"></canvas>
+  <div class="hero-scrim"></div>
+  <img class="core" id="core" src="{{ '/assets/images/inline-44095e7d0769aa93.webp' | relative_url }}" alt="The Quarium 7 emblem: a metallic Q and 7 around a column of blue energy." width="880" height="564">
+  <canvas id="beam" aria-hidden="true" width="1920" height="1080"></canvas>
+  <div class="hero-in">
+    <div class="hero-copy">
+      <p class="lineage">Engineered and built by KnightHawk Engineering, Houston, Texas. In live-fire testing since November 2026.</p>
+      <h1 id="h1">Next generation reactivity</h1>
+      <p class="promise">Superior results.</p>
+      <p class="lead"><b>Waste hydrocarbons in. Hydrogen-rich syngas out. PFAS destroyed in the same reaction zone.</b>
+        Quarium 7™ is a compact, high-intensity reactor platform. It converts the off-gas, vapors and waste liquids a site would otherwise flare, haul or inject into a hydrogen-rich synthesis gas, and it destroys PFAS in a hydrogen-enriched reaction zone, where the fluorine is driven to hydrogen fluoride, an acid gas that is scrubbed downstream and neutralized to a solid fluoride salt.</p>
+      <div class="cta">
+        <button class="btn btn-1" type="button" data-play="">Watch the announcement</button>
+        <a class="btn btn-2" href="#feedstocks">See the feedstocks</a>
+      </div>
+    </div>
+  </div>
+  <p class="fig1"><b>Fig. 1.</b> Live: a reaction field running in your browser. Waste molecules drift in from the left, the Quarium 7 core takes them apart, product gas streams out the right, and the column inside the Q is the reaction zone, alive. Drag to stir; click to fire a pulse. An illustration of what the platform does, not of how it is built.</p>
+  <dl class="status" aria-label="Quarium 7 at a glance">
+    <div><dt>Status</dt><dd>First live-fire test campaign underway</dd></div>
+    <div><dt>Feed today</dt><dd>Waste hydrocarbon gas</dd></div>
+    <div><dt>Scheduled</dt><dd>Integrated runs on client feedstock and PFAS wastewater</dd></div>
+    <div><dt>Product</dt><dd>Hydrogen-rich syngas (H₂ + CO)</dd></div>
+    <div><dt>Backed by</dt><dd>KnightHawk Engineering, est. 1991</dd></div>
+  </dl>
+</section>
 
+<!-- ============================== PLATFORM -->
+<section class="sec" id="platform">
+  <div class="wrap">
+    <h2>What Quarium 7 is</h2>
+    <p class="lead">Every refinery, chemical plant, recycler and well pad has streams on the wrong side of the ledger: off-gas that goes to the flare header, waste oils and spent solvents that leave by truck at a disposal cost per gallon, and process water or leachate that carries PFAS and cannot be discharged. Quarium 7 is a reactor platform that treats those streams as feedstock. A compact unit is placed at the point of generation; it converts the hydrocarbon content to a hydrogen-rich synthesis gas and destroys the halogenated contaminants that come with it in the same reaction zone.</p>
+    <div class="two">
+      <div class="defs">
+        <div><small>The feed</small><h3>Waste hydrocarbons, in any phase</h3><p>Flare and process off-gas, tank and loading vapors, pyrolysis oil, used and slop oils, spent solvents and still bottoms, and solids such as mixed plastics and scrap tires through a pyrolysis front end. Alongside them, PFAS-impacted process water, landfill leachate, treatment concentrates and AFFF.</p></div>
+        <div><small>The product</small><h3>A hydrogen-rich syngas</h3><p>Synthesis gas, hydrogen and carbon monoxide with a balance of CO₂ and methane, is one of the most useful intermediates in the industry. It can be fired as is in boilers, engines and turbines; run through standard shift and pressure-swing adsorption (PSA) units to recover the hydrogen; or used as feedstock for methanol, Fischer-Tropsch fuels and, through the hydrogen, ammonia.</p></div>
+        <div><small>The contaminants</small><h3>Destroyed, not relocated</h3><p>PFAS and other halogenated organics are broken down in the hydrogen-enriched reaction zone. The fluorine leaves the molecule as hydrogen fluoride, an acid gas, which is scrubbed downstream and neutralized to a stable fluoride salt, and the fluorine balance is closed on every run: fluorine in as PFAS, fluorine out as HF and fluoride salt.</p></div>
+        <div><small>The platform</small><h3>One reactor family, several duties</h3><p>The same unit is configured for a different stream and a different product slate, which is why Quarium 7 is a platform rather than a single machine. The reactor's configuration and operating method are proprietary and are not described on this site.</p></div>
+      </div>
+      <div>
+        <figure class="fig cut is-0"><div class="fig-box">
+          <svg class="bf" viewBox="0 0 640 400" role="img" aria-label="Block flow: waste hydrocarbons, PFAS water and difficult organics enter Quarium 7; a hydrogen-rich syngas leaves, used for hydrogen, for heat and power, or for chemicals and fuels; fluorine leaves as HF, which is scrubbed and neutralized to a stable fluoride salt.">
+            <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--ink)"></path></marker>
+                  <marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--accent)"></path></marker></defs>
+            <text class="m" x="22" y="34">IN</text>
+            <g>
+              <rect class="box" x="22" y="52" width="168" height="62"></rect><text class="h" x="36" y="80">Waste hydrocarbons</text><text class="s" x="36" y="100">gases, vapors, liquids</text>
+              <rect class="box" x="22" y="132" width="168" height="62"></rect><text class="h" x="36" y="160">PFAS water</text><text class="s" x="36" y="180">water, leachate, foam</text>
+              <rect class="box" x="22" y="212" width="168" height="62"></rect><text class="h" x="36" y="240">Difficult organics</text><text class="s" x="36" y="260">hazardous, halogenated</text>
+            </g>
+            <path class="flow" d="M190 83 H222 Q242 83 242 105 V148 H252" marker-end="url(#ah)"></path>
+            <path class="flow" d="M190 163 H252" marker-end="url(#ah)"></path>
+            <path class="flow" d="M190 243 H222 Q242 243 242 221 V178 H252" marker-end="url(#ah)"></path>
+            <rect class="core-box" x="254" y="112" width="126" height="104"></rect>
+            <text class="h" x="317" y="152" text-anchor="middle" font-size="16">QUARIUM 7</text>
+            <text class="s" x="317" y="172" text-anchor="middle" font-size="12">hydrogen-enriched</text><text class="s" x="317" y="188" text-anchor="middle" font-size="12">reaction zone</text>
+            <text class="m" x="317" y="104" text-anchor="middle">PROPRIETARY</text>
+            <text class="m" x="404" y="34">OUT</text>
+            <path class="flow out" d="M380 164 H400 Q412 164 412 150 V96 H420" marker-end="url(#ah2)"></path>
+            <rect class="box hot" x="422" y="52" width="196" height="62"></rect><text class="h" x="436" y="76">Hydrogen-rich syngas</text><text class="s" x="436" y="96">H₂ + CO (with CO₂, CH₄)</text>
+            <path class="flow out" d="M436 114 V268"></path>
+            <path class="flow out" d="M436 164 H450" marker-end="url(#ah2)"></path><path class="flow out" d="M436 216 H450" marker-end="url(#ah2)"></path><path class="flow out" d="M436 268 H450" marker-end="url(#ah2)"></path>
+            <g>
+              <rect class="box" x="452" y="140" width="166" height="46"></rect><text class="h" x="464" y="160" font-size="13.5">Hydrogen</text><text class="s" x="464" y="177" font-size="11.5">for the plant or for sale</text>
+              <rect class="box" x="452" y="192" width="166" height="46"></rect><text class="h" x="464" y="212" font-size="13.5">Heat and power</text><text class="s" x="464" y="229" font-size="11.5">boilers, engines, turbines</text>
+              <rect class="box" x="452" y="244" width="166" height="46"></rect><text class="h" x="464" y="264" font-size="13.5">Chemicals and fuels</text><text class="s" x="464" y="281" font-size="11.5">methanol, fuels, ammonia</text>
+            </g>
+            <line class="x" x1="317" y1="218" x2="317" y2="296"></line>
+            <rect class="box" x="217" y="298" width="200" height="54"></rect>
+            <text x="317" y="320" font-size="14" font-weight="600" text-anchor="middle">Fluorine out as HF</text>
+            <text class="s" x="317" y="340" text-anchor="middle">scrubbed, neutralized to a fluoride salt</text>
+            <text class="m" x="22" y="386">DESIGN INTENT. WHAT HAPPENS INSIDE THE BOX STAYS INSIDE THE BOX.</text>
+          </svg>
+        </div></figure>
+        <p class="cap"><b>Fig. 2.</b> What goes in and what comes out. One product gas leaves the reactor, and it can be used three ways. The box in the middle is the only thing on this site that is not described, and that is on purpose.</p>
+        <blockquote class="creed">Where energy becomes reactivity.™</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FEEDSTOCKS -->
+<section class="sec" id="feedstocks">
+  <div class="wrap">
+    <p class="eyebrow">What goes in</p>
+    <h2>Feedstocks we are built for</h2>
+    <p class="lead">If it is a hydrocarbon stream nobody wants, or water carrying fluorine nobody can treat, it belongs on this list. Each card says what the stream is, where it comes from and what Quarium 7 makes of it.</p>
+    <div class="feeds" id="feeds"></div>
+    <h3 class="ledger-h">The long list</h3>
+    <ul class="feedlist">
+      <li><b>Gases</b>Refinery and petrochemical off-gas, flare and vent gas, relief-header gas, associated gas at the well pad, biogas and landfill gas carrying siloxanes, hydrogen sulfide or halogenated contaminants, pyrolysis and gasification off-gas</li>
+      <li><b>Vapors</b>Tank-farm and loading vapors, thermal-desorption and thermal-recycling off-gas, solvent-laden vent streams, the organics driven off in e-waste processing</li>
+      <li><b>Liquids</b>Pyrolysis oil from plastics and tires, used motor and industrial oils, slop oil and tank bottoms, spent solvents and still bottoms, off-spec and contaminated product, glycols</li>
+      <li><b>Water and PFAS</b>PFAS-impacted industrial wastewater, landfill leachate, treatment concentrates (reverse-osmosis reject, ion-exchange regenerant, foam fractionate), AFFF concentrate, halogenated and hazardous organics</li>
+    </ul>
+    <div class="versus" aria-label="What happens to the stream today, and with Quarium 7">
+      <div class="vh"><b>The stream</b><b>What happens to it today</b><b>With Quarium 7</b></div>
+      <div class="vr"><b>Gas that is flared</b><span>It is combusted at the flare tip. The fuel value is lost, the hydrogen in it is lost, and routine flaring is a line on the permit and on the emissions inventory.</span><span>The same gas is converted to a hydrogen-rich syngas at the point of generation, and the fuel value comes back as heat, power or product.</span></div>
+      <div class="vr"><b>Liquids that are hauled</b><span>Used oil, slop oil, spent solvents and pyrolysis oil leave by truck, and the site pays per gallon for transport and disposal.</span><span>They are converted where they are generated. The site pays a processing fee instead of a hauling and disposal fee, and gets a product gas out of it.</span></div>
+      <div class="vr"><b>PFAS water that is filtered or concentrated</b><span>Granular activated carbon, ion-exchange resin, reverse osmosis and foam fractionation separate the PFAS from the water; none of them destroy it. The spent media and the concentrate are the next waste stream.</span><span>Those concentrates are feedstock for Quarium 7. The PFAS is broken down in the hydrogen-enriched reaction zone and the fluorine is captured as a stable fluoride salt.</span></div>
+      <div class="vr"><b>PFAS foam and spent media in storage</b><span>Legacy AFFF, spent carbon and drummed concentrate sit in warehouses, deep wells and landfill cells. Storage holds the problem; it does not end it.</span><span>They are destroyed on site, and a fluorine balance accounts for where the fluorine went: in as PFAS, out as captured fluoride.</span></div>
+      <div class="vr"><b>Fluorinated waste that is incinerated</b><span>An incinerator has to break the carbon–fluorine bond with temperature and residence time alone, in an oxidizing flame that is lean in hydrogen. Where destruction is incomplete, shorter-chain fluorinated products of incomplete combustion leave with the stack gas, which is why PFAS incineration is contested.</span><span>In a hydrogen-enriched reaction zone the fluorine has a stronger bond to go to, hydrogen fluoride, so the molecule is taken all the way apart and the HF is scrubbed out and neutralized. <a href="#chemistry">See the chemistry.</a></span></div>
+    </div>
+  </div>
+  <div class="outband">
+    <img loading="lazy" decoding="async" class="bg" src="{{ '/assets/images/inline-b22be5c2e399b95f.webp' | relative_url }}" alt="" onerror="this.remove()">
+    <div class="wrap">
+      <p>One product gas leaves the unit, and industry already knows what to do with it. From PFAS feeds there is one more product: the fluorine, as a solid salt.</p>
+      <div class="outs">
+        <div><b>Syngas, as fuel</b><span>Hydrogen and carbon monoxide burn cleanly in boilers, gas engines and turbines, so a site can raise steam or generate power from the stream it used to pay to dispose of.</span></div>
+        <div><b>Hydrogen, separated</b><span>Standard refinery equipment, a water-gas shift step and pressure-swing adsorption, recovers the hydrogen for hydrotreating, fuel cells or merchant sale.</span></div>
+        <div><b>Chemicals and fuels</b><span>Hydrogen and carbon monoxide are the building blocks of methanol and Fischer-Tropsch fuels, and the hydrogen is the feed for ammonia.</span></div>
+        <div><b>Fluoride salt, from PFAS</b><span>The fluorine is captured as a stable fluoride salt such as calcium fluoride, fluorspar, the mineral fluorine is mined from.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CHEMISTRY -->
+<section class="sec" id="chemistry">
+  <div class="wrap">
+    <p class="eyebrow">The PFAS question</p>
+    <h2>Where the fluorine goes</h2>
+    <p class="lead">PFAS, the per- and polyfluoroalkyl substances, earned the name "forever chemicals" because the carbon–fluorine bond is the strongest single bond in organic chemistry. Heat in an oxidizing flame tends to chip a PFAS molecule into shorter fluorinated fragments rather than finishing the job. Quarium 7 is designed to finish it by giving the fluorine somewhere better to be.</p>
+    <div class="chem">
+      <div>
+        <ul class="plain">
+          <li>A hydrogen-enriched reaction zone.<small>The waste hydrocarbon feed is the hydrogen source. Where the PFAS meets it, the zone is hot, intense and rich in hydrogen: the opposite of the excess-air, hydrogen-lean flame of an incinerator.</small></li>
+          <li>Fluorine prefers hydrogen.<small>The hydrogen–fluorine bond, about 570 kJ/mol, is stronger than the carbon–fluorine bond it leaves behind, about 485 kJ/mol. At reaction temperature in a hydrogen-rich environment, equilibrium moves fluorine off the carbon backbone and onto hydrogen as hydrogen fluoride, the most stable place for fluorine to be. The carbon is converted with the rest of the feed and leaves in the product gas as carbon monoxide and carbon dioxide.</small></li>
+          <li>Nothing left for fragments to re-form from.<small>With the fluorine committed to HF there is no pool of fluorinated fragments to recombine into shorter-chain PFAS downstream, which is the failure mode of under-heated, hydrogen-lean systems. The design aim is complete defluorination, measured rather than assumed.</small></li>
+          <li>HF is scrubbed and locked up.<small>HF is an acid gas, not a salt. Downstream, it is scrubbed from the product gas with lime or caustic and neutralized to a stable fluoride salt such as calcium fluoride, the mineral fluorine is mined from. Every PFAS run in the program closes the fluorine balance: fluorine in as PFAS, fluorine out as HF and fluoride, measured and reported with its conditions.</small></li>
+        </ul>
+        <div class="synergy"><i></i><p>This is why Quarium 7 treats waste hydrocarbons and PFAS water together. One stream brings the hydrogen, the other brings the fluorine, and the reaction zone does the rest.</p></div>
+      </div>
+      <div>
+        <figure class="fig cut is-1"><div class="fig-box">
+          <svg class="ladder" viewBox="0 0 640 470" role="img" aria-label="Bond-strength ladder: carbon-carbon 347, carbon-hydrogen 414, carbon-fluorine 485 and hydrogen-fluorine 570 kilojoules per mole. Fluorine moves from the carbon-fluorine bond to the stronger hydrogen-fluorine bond and leaves as HF, which is scrubbed and neutralized to a fluoride salt.">
+            <text class="lm" x="22" y="30">AVERAGE BOND STRENGTH, kJ/mol</text>
+            <g>
+              <text class="lab" x="22" y="72">C–C</text><rect class="lb" x="92" y="56" width="243" height="22"></rect><text class="lv" x="344" y="72">347</text>
+              <text class="lab" x="22" y="112">C–H</text><rect class="lb" x="92" y="96" width="290" height="22"></rect><text class="lv" x="391" y="112">414</text>
+              <text class="lab" x="22" y="152">C–F</text><rect class="lb cf" x="92" y="136" width="340" height="22"></rect><text class="lv" x="441" y="152">485</text>
+              <text class="lab" x="22" y="192">H–F</text><rect class="lb f" x="92" y="176" width="399" height="22"></rect><text class="lv" x="500" y="192">570</text>
+            </g>
+            <path class="lflow" d="M486 147 H575 Q592 147 592 164 V200" marker-end="url(#ah)"></path>
+            <text class="ls" x="618" y="226" text-anchor="end">fluorine moves to the stronger bond</text>
+            <text class="lm" x="22" y="262">THE PATHWAY</text>
+            <rect class="lbox" x="22" y="278" width="150" height="60"></rect><text class="lt" x="97" y="303" text-anchor="middle">PFAS</text><text class="ls" x="97" y="323" text-anchor="middle">C–F backbone</text>
+            <path class="lflow" d="M172 308 H208" marker-end="url(#ah)"></path>
+            <rect class="lbox hot" x="210" y="278" width="220" height="60"></rect><text class="lt" x="320" y="303" text-anchor="middle">Hydrogen-enriched hot zone</text><text class="ls" x="320" y="323" text-anchor="middle">hydrogen from the waste hydrocarbon</text>
+            <path class="lflow" d="M430 308 H466" marker-end="url(#ah)"></path>
+            <rect class="lbox" x="468" y="278" width="150" height="60"></rect><text class="lt" x="543" y="303" text-anchor="middle">HF + product gas</text><text class="ls" x="543" y="323" text-anchor="middle">the equilibrium end state</text>
+            <path class="lflow" d="M543 338 V372" marker-end="url(#ah)"></path>
+            <rect class="lbox" x="468" y="374" width="150" height="56"></rect><text class="lt" x="543" y="397" text-anchor="middle">Fluoride salt</text><text class="ls" x="543" y="417" text-anchor="middle">HF scrubbed and neutralized</text>
+            <text class="lm" x="22" y="400">TEXTBOOK AVERAGE BOND ENERGIES.</text>
+            <text class="lm" x="22" y="418">DESIGN INTENT; DESTRUCTION FIGURES</text>
+            <text class="lm" x="22" y="436">ARE PUBLISHED AS MEASURED.</text>
+          </svg>
+        </div></figure>
+        <p class="cap"><b>Fig. 3.</b> Why fluorine ends up as HF. In a hot, hydrogen-enriched zone the equilibrium end state for fluorine is hydrogen fluoride, not fluorocarbon fragments. Bond energies are textbook averages; they are the reason, not the result. The results come from the test program.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="legend-wrap"><div class="wrap"><span>The record</span><div class="legend"></div></div></div>
+
+<!-- ============================== TESTING -->
+<section class="sec" id="testing">
+  <div class="wrap">
+    <h2>Testing has begun</h2>
+    <p class="lead">Until November 2026, Quarium 7 existed in drawings and models. Now it runs. The first live-fire test campaign is underway on waste hydrocarbon gas, deliberately simple so that each later step can be measured against the one before it. Integrated testing with real client feedstock and PFAS wastewater begins in the coming weeks, with sampling and analysis of what leaves the unit. The program is gated: each campaign has defined measurements, and the results are published as each gate is passed.</p>
+    <figure class="fig cut"><div class="fig-box"><div class="film">
+      <div class="film-stage" id="stage">
+        <video id="loop" src="{{ '/assets/media/inline-29f5d7672045913f.mp4' | relative_url }}" poster="{{ '/assets/images/inline-ce676cfb37327637.webp' | relative_url }}" muted="" loop="" playsinline="" preload="none" aria-hidden="true"></video>
+        <button class="play" type="button" data-play="" aria-label="Play the announcement film (1 minute 29 seconds)"><span><i></i>Watch the announcement · 1:29</span></button>
+        <span class="lab t">Live-fire test, November 2026 · hardware intentionally obscured</span>
+        <span class="lab b">FIRST CAMPAIGN UNDERWAY</span>
+      </div>
+      <div>
+        <p class="film-k">THE PROGRAM, AS IT STANDS</p>
+        <h3>Three steps, in order</h3>
+        <div class="stage">
+          <div><small>Now · underway</small><p><strong>First campaign.</strong> Live fire on waste hydrocarbon gas. The unit runs in its simplest configuration, and light-off, steady-state operation and shutdown are proven before anything else is asked of it.</p></div>
+          <div><small>Scheduled · coming weeks</small><p><strong>Real client feedstock.</strong> Integrated runs on waste hydrocarbons as a client actually produces them, contaminants included, rather than on a clean surrogate gas.</p></div>
+          <div><small>Scheduled · coming weeks</small><p><strong>PFAS wastewater.</strong> PFAS-impacted water is fed to the hydrogen-enriched reaction zone, with the fluorine balance closed by sampling and analysis of the product gas, the scrubber liquid and the captured solids.</p></div>
+        </div>
+      </div>
+    </div></div></figure>
+    <p class="cap"><b>Fig. 4.</b> From the announcement film. The unit is deliberately frosted out of the picture; the flame is real and the footage is slowed 2.5 times.</p>
+    <div class="films">
+      <figure class="fig cut is-1"><div class="fig-box is-2">
+        <div class="yt" id="yt" data-id="7YCAzDp7mHU" role="group" aria-label="Meet Quarium 7, a film on the KnightHawk Engineering channel">
+          <img src="{{ '/assets/images/hqdefault_e41ad839.webp' | relative_url }}" alt="" loading="lazy" onerror="this.remove()">
+          <button class="play" type="button" aria-label="Play: Renewable Hydrogen and PFAS, Meet Quarium 7"><span><i></i>Meet Quarium 7™</span></button>
+        </div>
+      </div></figure>
+      <div>
+        <p class="film-k">ALSO WATCH</p>
+        <h3>Renewable hydrogen &amp; PFAS: meet Quarium 7™</h3>
+        <p class="body">The introduction film from the KnightHawk Engineering channel: what the platform is for and why it was built. Plays here from YouTube when you press play.</p>
+        <p class="body"><a href="https://www.youtube.com/watch?v=7YCAzDp7mHU">Open on YouTube</a></p>
+      </div>
+    </div>
+    <ol class="rules">
+      <li><h3>Start simple</h3><p>Before any integrated run, the platform proves it lights, holds steady state and shuts down on the simplest feed there is.</p></li>
+      <li><h3>Add one variable at a time</h3><p>Real feedstock, then wastewater, then both together. Each step is measured against the one before it.</p></li>
+      <li><h3>Publish what was measured, not what was hoped</h3><p>Yields, destruction and the fluorine balance leave this company only as measured numbers with their conditions attached, and they are published as each gate is passed. Where a result and an expectation disagree, the reason is found first.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================== SOLUTIONS -->
+<section class="sec" id="solutions">
+  <div class="wrap">
+    <p class="eyebrow">Who it is for</p>
+    <h2>Wherever the stream is</h2>
+    <p class="lead">A compact unit that goes to the stream, instead of the stream traveling to a plant. Pick the one that sounds like you.</p>
+    <div class="field-nav" id="sol-nav" role="tablist"><button type="button" role="tab" aria-selected="true">Refineries and petrochemical sites</button><button type="button" role="tab" aria-selected="false">Waste haulers and processors</button><button type="button" role="tab" aria-selected="false">Pyrolysis and recycling operators</button><button type="button" role="tab" aria-selected="false">Owners of PFAS water</button><button type="button" role="tab" aria-selected="false">Oil and gas producers</button><button type="button" role="tab" aria-selected="false">Government and defense</button></div>
+    <div class="sol" id="sol"><div><h3>Your flare is a feed</h3><p class="body">Off-gas, vent gas and vapors that are flared, scrubbed or paid away today are converted to a hydrogen-rich syngas inside your fence line: hydrogen for the hydrotreaters, syngas to the fuel-gas header, and routine flaring off the emissions inventory.</p><ul><li>Flare, vent and relief-header gas</li><li>Process off-gas and tank-farm vapors</li><li>Hydrogen to the hydrotreaters; syngas to the fuel-gas header</li></ul><div class="chain"><span>waste gas</span><i></i><span>Quarium 7</span><i></i><span>hydrogen-rich syngas</span></div></div><div class="ph" data-label="Refineries and petrochemical sites"><img loading="lazy" decoding="async" src="{{ '/assets/images/inline-15977b357ba13966.webp' | relative_url }}" alt="" onerror="this.parentNode.classList.add('nopic'); this.remove()"><span class="cap2">Refineries and petrochemical sites</span></div></div>
+    <h3 class="ledger-h">Working with us</h3>
+    <ol class="path">
+      <li><h3>Describe the stream</h3><p>What it is, roughly how much, how it is handled now and what that costs. An email with that much in it is enough to start.</p><small>An email from you</small></li>
+      <li><h3>Fit assessment</h3><p>We tell you plainly where the platform stands on your stream today, what we would need to know about its composition and flow, and what a sample run would involve.</p><small>A plain answer from us</small></li>
+      <li><h3>Sample run, Houston</h3><p>Your material in the Quarium 7 test cell, with the results reported to you as measured, conditions attached.</p><small>Measured results</small></li>
+      <li><h3>Demonstration on site</h3><p>A unit on your stream, producing the data a permit, a licensee and a lender will want, on the way to a supplied or licensed deployment.</p><small>A unit on your stream</small></li>
+    </ol>
+    <div class="unit" aria-label="About the unit">
+      <div><b>Compact</b><span>The unit is sized to the stream rather than to a plant, and it goes to where the stream is generated.</span></div>
+      <div><b>One family</b><span>The same reactor platform across gases, vapors, liquids and PFAS-impacted water.</span></div>
+      <div><b>Built in Houston</b><span>Designed, analyzed, fabricated and tested inside KnightHawk Engineering.</span></div>
+      <div><b>Open on results</b><span>Test results are published as the gated program passes each gate. The reactor's configuration and operating method are the only things kept proprietary.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PLAIN ANSWERS -->
+<section class="sec" id="answers">
+  <div class="wrap">
+    <h2>Plain answers</h2>
+    <p class="lead">The questions a cold reader asks first, answered without the brochure voice.</p>
+    <div class="faq">
+      <details><summary>Is Quarium 7 an incinerator?</summary><div class="a"><p>No. An incinerator oxidizes waste in excess air to be rid of it and leaves only a flue gas. Quarium 7 is a conversion platform: a hot, hydrogen-enriched reaction zone that converts the hydrocarbon to a hydrogen-rich syngas, which is why it makes a product instead of a flue gas. PFAS brought into that zone is broken down on the way through.</p></div></details>
+      <details><summary>Where does the fluorine from PFAS end up?</summary><div class="a"><p>As hydrogen fluoride, an acid gas, which is scrubbed downstream with lime or caustic and neutralized to a stable fluoride salt. The hydrogen–fluorine bond is stronger than the carbon–fluorine bond, so in a hydrogen-rich zone at reaction temperature that is where equilibrium sends the fluorine. Each PFAS run in the program accounts for the fluorine in and the fluorine out.</p></div></details>
+      <details><summary>What comes out of the unit?</summary><div class="a"><p>A hydrogen-rich synthesis gas: hydrogen and carbon monoxide with a balance of carbon dioxide and methane. It can be fired as is for heat and power, run through standard shift and PSA units to recover the hydrogen, or used as chemical feedstock. From PFAS feeds the fluorine comes out as a captured fluoride salt. Yields for each feed are published as measured, with their conditions.</p></div></details>
+      <details><summary>What can it take?</summary><div class="a"><p>Waste hydrocarbons in general: gases, vapors and liquids, and solids such as plastics and tires through a pyrolysis front end. PFAS-impacted water, landfill leachate, treatment concentrates and AFFF.</p></div></details>
+      <details><summary>How big is a unit, and what does it cost?</summary><div class="a"><p>Compact and site-placed, sized to the stream. Dimensions and capacities will be published as the demonstration unit is defined; commercial terms are worked out per project, and a fit assessment starts with an email. The usual shape of a deal is a processing fee on the stream plus the value of the product gas.</p></div></details>
+      <details><summary>Can I see the test data?</summary><div class="a"><p>Yes, and so will everyone else. The test program is gated: each campaign has defined measurements, and when a gate is passed the results are published here with their conditions attached. Good numbers do not stay in a drawer. What stays private is the reactor's configuration and operating method, not the results.</p></div></details>
+      <details><summary>What about permits and emissions?</summary><div class="a"><p>Sampling of the product gas and a closed fluorine balance are part of the test program, because they are what a permit writer asks for. Permitting for a deployment is handled site by site, with the site and its air authority.</p></div></details>
+      <details><summary>What is the status today?</summary><div class="a"><p>The first live-fire test campaign is underway on waste hydrocarbons, deliberately simple. Integrated testing with real client feedstock and PFAS wastewater begins in the coming weeks, and results are posted here as each gate is passed. The next seed round is expected to open in the first quarter of 2027.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== STEALTH -->
+<section class="sec" id="stealth">
+  <div class="wrap">
+    <div class="stealth">
+      <div>
+        <h2>Stealth by design</h2>
+        <p class="lead is-3">The flame is public. The hardware is not.</p>
+        <ul class="plain">
+          <li>The design stays private.<small>The reactor's configuration and operating method are proprietary and are not shown, described or implied anywhere on this site.</small></li>
+          <li>What we publish is what it does.<small>Feeds, products, the chemistry of where things end up, and measured results with their conditions.</small></li>
+          <li>Results go public as gates are passed.<small>Each test campaign has a gate with defined measurements. When a gate is passed, the numbers are published with their conditions attached.</small></li>
+          <li>Built in-house, on KnightHawk's own machines.<small>Design, analysis, fabrication and testing inside one perimeter.</small></li>
+        </ul>
+      </div>
+      <div>
+        <figure class="fig cut obs is-1"><div class="fig-box is-2">
+          <img loading="lazy" decoding="async" src="{{ '/assets/images/inline-6ce6e3354f1e022d.webp' | relative_url }}" alt="A frame from the test film: the unit is frosted out behind a thin blue contour; only the flame is clear.">
+          <span class="lab">Proprietary hardware · intentionally obscured</span>
+        </div></figure>
+        <p class="cap"><b>Fig. 5.</b> A frame from the test film. Everything inside the contour is the part we do not talk about.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PARTNERS -->
+<section class="sec" id="partners">
+  <div class="wrap">
+    <h2>Partners</h2>
+    <p class="lead">Quarium 7 is built, tested and backed by people with their names on it.</p>
+    <div class="partners">
+      <figure class="fig cut partner is-1">
+        <img loading="lazy" decoding="async" class="on-black" src="{{ '/assets/images/inline-be13d7a386d6b115.webp' | relative_url }}" alt="KnightHawk Engineering" width="420" height="373">
+        <div><small>Engineering, fabrication and test partner</small><h3>KnightHawk Engineering, Inc.</h3><p>Houston, Texas, since 1991. Failure analysis, advanced simulation, root-cause investigation and digital-twin modeling for petrochemical, energy and emerging-technology clients. KnightHawk provides the engineers, the shop and the thirty-five-year casebook behind the platform. <a href="https://knighthawk.com">knighthawk.com</a></p></div>
+      </figure>
+      <figure class="fig cut partner is-1">
+        <img loading="lazy" decoding="async" src="{{ '/assets/images/inline-3baab844f0202585.webp' | relative_url }}" alt="Quarium 7" width="1120" height="739">
+        <div><small>The platform company</small><h3>Quarium 7 LLC</h3><p>Holds the Quarium 7™ technology and brings it to market. Engineering, fabrication and the test program are carried out by KnightHawk Engineering. Partners bring a stream; Quarium 7 brings the unit that deals with it.</p></div>
+      </figure>
+    </div>
+    <div class="partner-note"><span>Feedstock, equipment and testing-funding partners are named here as agreements allow.</span><a class="btn btn-2" href="#contact">Become a partner</a></div>
+  </div>
+</section>
+
+<!-- ============================== THE HOUSE / CONTACT -->
+<section class="sec" id="house">
+  <div class="wrap">
+    <h2>Backed by KnightHawk</h2>
+    <p class="lead">Quarium 7 is not a start-up with a slide deck. It is a technology company with thirty-five years of engineering behind it, a shop that built the prototype, and a laboratory that holds every result to the evidence.</p>
+    <div class="house">
+      <figure class="fig cut is-1"><div class="fig-box">
+        <img loading="lazy" decoding="async" class="khe-logo" src="{{ '/assets/images/inline-be13d7a386d6b115.webp' | relative_url }}" alt="KnightHawk Engineering" width="420" height="373">
+        <h3>KnightHawk Engineering, Inc.</h3>
+        <p class="sub">Houston, Texas · est. 1991</p>
+        <p class="body">KnightHawk Engineering opened in Houston in 1991 to take on failures, fires and machines that would not run, and its clients have included NASA, Shell, ExxonMobil, Chevron and the Department of Defense. Thirty-five years of multiphysics analysis, failure investigation and process-equipment work, including furnaces, reactors and high-temperature equipment, is the engineering behind Quarium 7. The platform was designed, analyzed and built in-house in 2026, and its first live-fire test campaign began in November 2026.</p>
+        <ul class="facts">
+          <li><b>1991</b>founded in Houston</li>
+          <li><b>35 yrs</b>of the hard problems</li>
+          <li><b>2,500+</b>multiphysics projects</li>
+          <li><b>In-house</b>design, build and test</li>
+        </ul>
+      </div></figure>
+      <figure class="fig cut is-1"><div class="fig-box">
+        <img loading="lazy" decoding="async" class="q7-logo" src="{{ '/assets/images/inline-3baab844f0202585.webp' | relative_url }}" alt="Quarium 7" width="1120" height="739">
+        <h3>The Quarium 7 team</h3>
+        <p class="sub">Houston, Texas · test cell on site</p>
+        <p class="body">KnightHawk's principals, process and design engineers, materials lab and analysis group, with the platform as their job. Names and bios are shared with partners and investors on request.</p>
+        <ul class="facts">
+          <li><b>Platform</b>one reactor family, several duties</li>
+          <li><b>Private</b>the design stays inside</li>
+          <li><b>Measured</b>claims follow the data</li>
+          <li><b>Q1 2027</b>next seed round expected</li>
+        </ul>
+      </div></figure>
+    </div>
+    <div class="contact" id="contact">
+      <div>
+        <img loading="lazy" decoding="async" class="close-core" src="{{ '/assets/images/inline-44095e7d0769aa93.webp' | relative_url }}" alt="" width="880" height="564">
+        <h2>Describe your stream.</h2>
+        <p class="lead is-4">A waste gas, a PFAS problem, a liquid that costs you money to be rid of. Tell us what it is and roughly how much of it there is. We will tell you, plainly, where the platform stands on it today and what a first fit assessment would involve.</p>
+        <address>
+          <div><b>Quarium 7 LLC</b>Houston, Texas</div>
+          <div><b>KnightHawk Engineering, Inc.</b>Houston, Texas · <a href="https://knighthawk.com">knighthawk.com</a></div>
+        </address>
+        <div class="sign"><i></i><p>Next generation reactivity. Superior results.</p></div>
+      </div>
+      <div class="ask cut fig-box" id="ask">
+        <p class="film-k">WHAT TO SEND</p>
+        <ul class="send">
+          <li><b>The stream</b><span>Off-gas, flare gas, pyrolysis oil, used oil, spent solvent, PFAS-impacted water, AFFF concentrate, leachate: whatever it is, in your words.</span></li>
+          <li><b>Roughly how much</b><span>Gallons per day, scfm, tons per month; an order of magnitude is enough to start.</span></li>
+          <li><b>How it is handled today, and what that costs</b><span>Flared, hauled, incinerated, injected, stored, or treated and concentrated.</span></li>
+          <li><b>What is in it, if you know</b><span>Composition, contaminants, halogens, water content, sulfur. If you do not know yet, say so.</span></li>
+        </ul>
+        <div><a class="btn btn-1" href="https://knighthawk.com">Write to KnightHawk</a></div>
+        <p class="fine">A plain email is enough. We come back to you with where the platform stands on your stream today and what a sample run would involve.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============================== INVESTORS VIEW -->
+<main id="investors" class="inv" hidden="" aria-labelledby="inv-h1">
+<section class="inv-hero">
+  <img loading="lazy" decoding="async" class="inv-core" src="{{ '/assets/images/inline-44095e7d0769aa93.webp' | relative_url }}" alt="" width="880" height="564">
+  <div class="wrap">
+    <p class="lineage">Quarium 7 LLC · a KnightHawk Engineering technology · for investors</p>
+    <h1 id="inv-h1">First fire is lit. The next round opens in Q1 2027.</h1>
+    <p class="lead is-3"><strong>Quarium 7 has crossed from drawings to live fire.</strong> The first test campaign is underway, integrated testing on real client feedstock and PFAS wastewater begins in the coming weeks, and the next seed round is expected to open in the first quarter of 2027. This page says what the money would do and what has to be true before it is asked for.</p>
+    <div class="cta"><a class="btn btn-1" href="#inv-offering">The round</a><button class="btn btn-2" type="button" data-play="">Watch the announcement</button></div>
+  </div>
+</section>
+
+<section class="sec" id="inv-why">
+  <div class="wrap">
+    <h2 class="rv">Why now</h2>
+    <p class="lead rv">Three things changed in November 2026: the platform runs, the feeds are lined up, and the people who supplied them are already at the table.</p>
+    <div class="horizon rv">
+      <div class="rv"><small>It runs</small><h3>From models to fire</h3><p>The first live-fire campaign is underway on waste hydrocarbon gas. The platform lights, holds steady and shuts down on command, and the integrated campaigns build on that baseline one variable at a time.</p></div>
+      <div class="rv"><small>The feeds are real</small><h3>Client streams, not surrogates</h3><p>Real client feedstock and PFAS wastewater are on deck for integrated testing in the coming weeks, supplied by partners who want the answer as much as we do.</p></div>
+      <div class="rv"><small>Two markets, one unit</small><h3>Paid to take it, paid for what comes out</h3><p>Owners of PFAS-impacted water and foam pay by the gallon to be rid of it, and the market is short of answers that destroy rather than relocate. Waste hydrocarbons cost their owners money today and become a hydrogen-rich syngas in the same unit. One platform is paid on the way in and on the way out.</p></div>
+    </div>
+    <div class="unit rv" aria-label="How the platform earns">
+      <div><b>Processing fees</b><span>Paid to take the streams that are expensive to flare, haul, store or treat.</span></div>
+      <div><b>Product gas</b><span>Syngas fired for heat and power, hydrogen separated for the plant or merchant sale, or feedstock for chemicals and fuels.</span></div>
+      <div><b>Units and licenses</b><span>Supplied units and licensed deployments, built in Houston.</span></div>
+      <div><b>The record</b><span>Measured results that make the next deployment easier to permit and finance than the last.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="inv-proof">
+  <div class="wrap">
+    <h2 class="rv">What the test program will show</h2>
+    <p class="lead rv">Investors are not asked to believe a design. They are asked to watch a program. These are its milestones, in order, and each is published as measured when it is reached.</p>
+    <ol class="rules three rv">
+      <li><h3>First campaign</h3><p>Live fire on waste hydrocarbon gas, proving operability, stability and control across the operating range. <strong>Underway.</strong></p></li>
+      <li><h3>Integrated testing</h3><p>Real client feedstock, then PFAS wastewater, with sampling of what leaves the unit and a closed fluorine balance. <strong>Begins in the coming weeks.</strong></p></li>
+      <li><h3>Demonstration</h3><p>A demonstration-scale unit on a partner's real stream, producing the data a licensee, a lender and a regulator will want. <strong>The stage after that.</strong></p></li>
+    </ol>
+    <h3 class="ledger-h rv">What has to be true</h3>
+    <ul class="plain rv">
+      <li class="rv">It runs on real feed, not only on a clean surrogate.<small>Operability on client streams as they are actually produced, with their contaminants.</small></li>
+      <li class="rv">The fluorine goes where the chemistry says it goes.<small>PFAS destruction and a closed fluorine balance on real wastewater, measured and reported with conditions.</small></li>
+      <li class="rv">The economics close on a partner's stream.<small>Processing fee plus product value against the cost of the unit and its operation, on a real site.</small></li>
+      <li class="rv">The design stays private while the results go public.<small>The intellectual-property work that keeps the configuration and operating method defensible.</small></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="inv-stealth">
+  <div class="wrap">
+    <h2 class="rv">Why Quarium 7, and why it is hard to copy</h2>
+    <p class="lead rv">The edge is a platform designed from first principles by people who have spent thirty-five years taking apart the equipment that failed. What they learned is in the unit, and the unit stays private.</p>
+    <ul class="plain rv">
+      <li class="rv">A casebook no one else has.<small>Thirty-five years and more than 2,500 multiphysics projects at KnightHawk Engineering, including the furnaces, reactors and high-temperature equipment that taught the team what survives.</small></li>
+      <li class="rv">Feedstock breadth is the business.<small>Gases, vapors, liquids and PFAS-impacted water through one reactor family. The unit is not hostage to one waste stream, one customer or one price.</small></li>
+      <li class="rv">The chemistry is on our side.<small>Fluorine would rather be HF than stay on a carbon chain. A hydrogen-enriched zone fed by the waste hydrocarbon turns a two-problem site into a one-unit answer.</small></li>
+      <li class="rv">Private by design, public on results.<small>Designed, built and tested in-house. The configuration and operating method are not published; the technical file is shared only under confidentiality. Test results are published as each gate is passed.</small></li>
+      <li class="rv">Claims follow the data.<small>Every figure that leaves the company is measured, labeled and checked. Investors get the same discipline the engineers get.</small></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="inv-offering">
+  <div class="wrap">
+    <h2 class="rv">The next seed round</h2>
+    <p class="lead rv">Expected to open in the first quarter of 2027. The terms will be in the definitive documents; this is the shape of it.</p>
+    <figure class="fig cut rv"><div class="fig-box">
+      <dl class="terms">
+        <div class="tier rv"><dt>Seed</dt><dd><b>Expected to open Q1 2027</b>A priced round to carry the platform from integrated testing to a demonstration-scale unit on a partner's real stream.</dd></div>
+        <div class="rv"><dt>Use of funds</dt><dd><b>Testing, demonstration, verification, protection</b>Integrated test campaigns on client feedstock and PFAS wastewater; the demonstration-scale unit; sampling and analysis; and the intellectual-property work that keeps the design private and defensible.</dd></div>
+        <div class="rv"><dt>What investors get</dt><dd><b>The technical file, and the team</b>The technical file under confidentiality, the test data as it is produced, the engineering team on the call, and a seat at the table before the demonstration unit is placed.</dd></div>
+        <div class="rv"><dt>Who is already in</dt><dd><b>The partners who supplied feedstock, equipment and testing funding</b>The first campaign exists because of them. Thank you.</dd></div>
+      </dl>
+    </div></figure>
+    <div class="inv-next rv">
+      <div>
+        <h3>Request the investor materials</h3>
+        <p class="body">The materials are shared under a confidentiality agreement with qualified investors. Ask through KnightHawk Engineering and say Quarium 7.</p>
+        <a class="big" href="https://knighthawk.com">knighthawk.com</a>
+      </div>
+      <figure class="fig cut is-1"><div class="fig-box is-2"><img loading="lazy" decoding="async" src="{{ '/assets/images/inline-f53cf2129f7b2c38.webp' | relative_url }}" alt="The Quarium 7 prototype under a cover, lit from above." class="is-5"></div></figure>
+    </div>
+    <p class="legal rv"><b>Important notice.</b> This page is provided for information only. It is not an offer to sell, or a solicitation of an offer to buy, any security, and it should not be relied on in making an investment decision. Any offering will be made only by means of definitive offering documents, only to qualified investors, and only where permitted by applicable securities laws. This page contains forward-looking statements, including statements about the company's test program, planned demonstration unit, markets and financing. Those statements are based on current plans and expectations and are subject to risks and uncertainties; actual events may differ materially. Statements about what the Quarium 7 platform is built to do are design aims unless expressly identified as measured results.</p>
+  </div>
+</section>
+</main>
+
+<dialog class="modal" id="modal" aria-label="Quarium 7 announcement film">
+  <button class="close" type="button" data-close="">Close ×</button>
+  <video id="film" src="{{ '/assets/media/q7-announcement-film.mp4' | relative_url }}" poster="{{ '/assets/images/inline-ce676cfb37327637.webp' | relative_url }}" controls="" playsinline="" preload="none"></video>
+</dialog>
